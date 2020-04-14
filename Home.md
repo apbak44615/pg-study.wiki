@@ -1,7 +1,7 @@
 ## スキルチェック
 
-https://github.com/apbak44615/skill-check (Java)
-https://github.com/apbak44615/skill-check-cpp (C++)
+https://github.com/apbak44615/skill-check (Java)<br/>
+https://github.com/apbak44615/skill-check-cpp (C++)<br/>
 https://github.com/apbak44615/typescript-study (TypeScript)
 
 ## おすすめの課題
